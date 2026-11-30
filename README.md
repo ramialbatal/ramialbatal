@@ -9,7 +9,7 @@ My personal open-source work: projects that use data and AI to make the question
 
 #### Live clocks
 
-Live clocks that answer one big question each, in plain words and second by second, from the latest official data. They're in English, French, Spanish and Arabic, and free to embed on any website.
+Each clock answers one big question in plain words, second by second, from the latest official data. All are in English, French, Spanish and Arabic, and free to embed on any website.
 
 | Clock | The question it answers | |
 |---|---|---|
