@@ -3,9 +3,9 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 - **AI leadership:** I lead the AI function at Beamery, turning job data into practical tools for talent and workforce planning.
 - **Research:** At Dublin City University I worked on lifelogging systems and co-founded and organised the [NTCIR Lifelog evaluation benchmark](https://lifelogsearch.org/). Earlier, in Grenoble, I worked on automatic image annotation and visual concept detection.
 
-### AI for things that matter
+### Personal projects
 
-My personal open-source work: projects that use data and AI to make the questions that matter easier to see, understand and act on. Everything is open, documented and open to contributions.
+Open-source projects that use data and AI to make the questions that matter easier to see, understand and act on. Everything is open, documented and open to contributions.
 
 #### Live clocks
 
