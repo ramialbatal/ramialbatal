@@ -23,9 +23,11 @@ All five share [clock-core](https://github.com/ramialbatal/clock-core), an open 
 
 #### Auto-research
 
-<a href="https://github.com/ramialbatal/autozip"><img src="https://raw.githubusercontent.com/ramialbatal/autozip/main/docs/banner.svg" width="420" alt="autozip: smaller zip files, found by AI agents"></a>
+<a href="https://github.com/ramialbatal/autozip"><img src="images/autozip.svg" width="180" align="left" hspace="12" alt="autozip: smaller zip files, found by AI agents"></a>
 
 [autozip](https://github.com/ramialbatal/autozip) is a small lab that runs itself: AI agents run compression experiments one after another, overnight, to build a better zip encoder. Each round, an agent tries one idea. A fixed referee checks that every file still unzips byte for byte, times it and scores it. Better versions are kept, and the rest are undone and logged.
+
+<br clear="left">
 
 - **The goal:** zip files smaller than `zip -9` and Google's zopfli, in half of zopfli's time, that still open in any unzip tool.
 - **So far:** from zip's own algorithm to 6% smaller than `zip -9` at the first milestone, with the strongest level already just ahead of zopfli on the practice files.
