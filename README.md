@@ -13,15 +13,17 @@ Each clock answers one big question in plain words, second by second, from the l
 
 | Clock | The question it answers | |
 |---|---|---|
-| [Warming](https://ramialbatal.github.io/warming-clock/) | How much hotter is the world, and how close are we to the 1.5°C limit? | [code](https://github.com/ramialbatal/warming-clock) |
-| [Emissions](https://ramialbatal.github.io/emissions-clock/) | Are CO₂ and methane emissions falling fast enough? | [code](https://github.com/ramialbatal/emissions-clock) |
-| [Renewables](https://ramialbatal.github.io/renewables-clock/) | Is the world on track to triple renewable power by 2030? | [code](https://github.com/ramialbatal/renewables-clock) |
-| [Peace](https://ramialbatal.github.io/peace-clock/) | Is the world spending more on armies, and at what human cost? | [code](https://github.com/ramialbatal/peace-clock) |
-| [Jobs](https://ramialbatal.github.io/jobs-clock/) | Is job growth keeping up with the people looking for work? | [code](https://github.com/ramialbatal/jobs-clock) |
+| <img src="https://ramialbatal.github.io/warming-clock/img/icon.svg" width="22" height="22" alt="" align="center"> [Warming](https://ramialbatal.github.io/warming-clock/) | How much hotter is the world, and how close are we to the 1.5°C limit? | [code](https://github.com/ramialbatal/warming-clock) |
+| <img src="https://ramialbatal.github.io/emissions-clock/img/icon.svg" width="22" height="22" alt="" align="center"> [Emissions](https://ramialbatal.github.io/emissions-clock/) | Are CO₂ and methane emissions falling fast enough? | [code](https://github.com/ramialbatal/emissions-clock) |
+| <img src="https://ramialbatal.github.io/renewables-clock/img/icon.svg" width="22" height="22" alt="" align="center"> [Renewables](https://ramialbatal.github.io/renewables-clock/) | Is the world on track to triple renewable power by 2030? | [code](https://github.com/ramialbatal/renewables-clock) |
+| <img src="https://ramialbatal.github.io/peace-clock/img/icon.svg" width="22" height="22" alt="" align="center"> [Peace](https://ramialbatal.github.io/peace-clock/) | Is the world spending more on armies, and at what human cost? | [code](https://github.com/ramialbatal/peace-clock) |
+| <img src="https://ramialbatal.github.io/jobs-clock/img/icon.svg" width="22" height="22" alt="" align="center"> [Jobs](https://ramialbatal.github.io/jobs-clock/) | Is job growth keeping up with the people looking for work? | [code](https://github.com/ramialbatal/jobs-clock) |
 
 All five share [clock-core](https://github.com/ramialbatal/clock-core), an open toolkit with notes on how they're built and how to add a new one.
 
 #### Auto-research
+
+<a href="https://github.com/ramialbatal/autozip"><img src="https://raw.githubusercontent.com/ramialbatal/autozip/main/docs/banner.svg" width="420" alt="autozip: smaller zip files, found by AI agents"></a>
 
 [autozip](https://github.com/ramialbatal/autozip) is a small lab that runs itself: AI agents run compression experiments one after another, overnight, to build a better zip encoder. Each round, an agent tries one idea. A fixed referee checks that every file still unzips byte for byte, times it and scores it. Better versions are kept, and the rest are undone and logged.
 
