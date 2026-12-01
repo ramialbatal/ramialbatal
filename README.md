@@ -5,6 +5,10 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 
 ## Personal projects
 
+<table>
+<tr>
+<td>
+
 ### Live clocks
 
 <a href="https://ramialbatal.github.io/"><img src="images/clocks.svg" width="180" align="left" hspace="12" alt="live clocks: the world's big questions, second by second"></a>
@@ -17,6 +21,14 @@ Five clocks, each answering one big question in plain words, second by second, f
 - **For everyone:** in English, French, Spanish and Arabic, and free to embed on any website.
 - **Open source:** all five are built on [clock-core](https://github.com/ramialbatal/clock-core), a shared toolkit with notes on how they're built and how to add a new one.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### Auto-research
 
 <a href="https://github.com/ramialbatal/autozip"><img src="images/autozip.svg" width="180" align="left" hspace="12" alt="autozip: smaller zip files, found by AI agents"></a>
@@ -28,6 +40,10 @@ Five clocks, each answering one big question in plain words, second by second, f
 - **The goal:** zip files smaller than `zip -9` and Google's zopfli, in half of zopfli's time, that still open in any unzip tool.
 - **So far:** from zip's own algorithm to 6% smaller than `zip -9` at the first milestone, with the strongest level already just ahead of zopfli on the practice files.
 - **Built to be trusted:** a score fixed before round 1, hidden test files the agents never see, and AI-written code run only in throwaway sandboxes.
+
+</td>
+</tr>
+</table>
 
 ## Find me
 
