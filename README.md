@@ -5,8 +5,6 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 
 ### Personal projects
 
-Open-source projects where I explore what data and AI can do, from live clocks on the world's big questions to AI agents that run their own research. Everything is open, documented and open to contributions.
-
 #### Live clocks
 
 Each clock answers one big question in plain words, second by second, from the latest official data. All are in English, French, Spanish and Arabic, and free to embed on any website.
