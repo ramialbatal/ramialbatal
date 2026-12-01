@@ -3,9 +3,9 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 - **AI leadership:** I lead the AI function at Beamery, turning job data into practical tools for talent and workforce planning.
 - **Research:** At Dublin City University I worked on lifelogging systems and co-founded and organised the [NTCIR Lifelog evaluation benchmark](https://lifelogsearch.org/). Earlier, in Grenoble, I worked on automatic image annotation and visual concept detection.
 
-### Personal projects
+## Personal projects
 
-#### Live clocks
+### Live clocks
 
 Each clock answers one big question in plain words, second by second, from the latest official data. All are in English, French, Spanish and Arabic, and free to embed on any website.
 
@@ -19,7 +19,7 @@ Each clock answers one big question in plain words, second by second, from the l
 
 All five share [clock-core](https://github.com/ramialbatal/clock-core), an open toolkit with notes on how they're built and how to add a new one.
 
-#### Auto-research
+### Auto-research
 
 <a href="https://github.com/ramialbatal/autozip"><img src="images/autozip.svg" width="180" align="left" hspace="12" alt="autozip: smaller zip files, found by AI agents"></a>
 
@@ -31,6 +31,6 @@ All five share [clock-core](https://github.com/ramialbatal/clock-core), an open 
 - **So far:** from zip's own algorithm to 6% smaller than `zip -9` at the first milestone, with the strongest level already just ahead of zopfli on the practice files.
 - **Built to be trusted:** a score fixed before round 1, hidden test files the agents never see, and AI-written code run only in throwaway sandboxes.
 
-### Find me
+## Find me
 
 [Website](https://ramialbatal.github.io) · [LinkedIn](https://www.linkedin.com/in/ramialbatal) · [Google Scholar](https://scholar.google.com/citations?user=tuG6AlQAAAAJ)
