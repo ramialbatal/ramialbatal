@@ -5,7 +5,7 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 
 ### Personal projects
 
-Open-source projects that use data and AI to make the questions that matter easier to see, understand and act on. Everything is open, documented and open to contributions.
+Open-source projects where I explore what data and AI can do, from live clocks on the world's big questions to AI agents that run their own research. Everything is open, documented and open to contributions.
 
 #### Live clocks
 
@@ -20,6 +20,14 @@ Each clock answers one big question in plain words, second by second, from the l
 | [Jobs](https://ramialbatal.github.io/jobs-clock/) | Is job growth keeping up with the people looking for work? | [code](https://github.com/ramialbatal/jobs-clock) |
 
 All five share [clock-core](https://github.com/ramialbatal/clock-core), an open toolkit with notes on how they're built and how to add a new one.
+
+#### Auto-research
+
+[autozip](https://github.com/ramialbatal/autozip) is a small lab that runs itself: AI agents run compression experiments one after another, overnight, to build a better zip encoder. Each round, an agent tries one idea. A fixed referee checks that every file still unzips byte for byte, times it and scores it. Better versions are kept, and the rest are undone and logged.
+
+- **The goal:** zip files smaller than `zip -9` and Google's zopfli, in half of zopfli's time, that still open in any unzip tool.
+- **So far:** from zip's own algorithm to 6% smaller than `zip -9` at the first milestone, with the strongest level already just ahead of zopfli on the practice files.
+- **Built to be trusted:** a score fixed before round 1, hidden test files the agents never see, and AI-written code run only in throwaway sandboxes.
 
 ### Find me
 
