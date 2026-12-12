@@ -25,7 +25,7 @@ Skills that any coding agent can load: Claude Code, Codex, Cursor, Gemini CLI an
 
 <a href="https://github.com/ramialbatal/mapper-builder"><img src="images/mapper-builder.svg" width="180" align="left" hspace="12" alt="mapper-builder: any text in, the matching entry of your list out"></a>
 
-[mapper-builder](https://github.com/ramialbatal/mapper-builder) standardises messy data fields before you count or analyse them. It builds mappers: each takes a messy text, such as `"sr. sw eng"` or a receipt line, and returns the matching entry of your list or hierarchy (O*NET, ESCO, ICD-10 or your own categories).
+[mapper-builder](https://github.com/ramialbatal/mapper-builder) standardises messy data fields before you count or analyse them. It builds mappers: each takes a messy text and returns the matching entry of your list or hierarchy, such as `"loo roll"` to `Household > Toilet roll`.
 
 <br clear="left">
 
