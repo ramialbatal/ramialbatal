@@ -7,22 +7,37 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 
 ### Agent skills
 
+Skills that any coding agent can load: Claude Code, Codex, Cursor, Gemini CLI and others.
+
+#### PromptVet
+
+<a href="https://github.com/ramialbatal/promptvet"><img src="images/promptvet.svg" width="180" align="left" hspace="12" alt="PromptVet: find every AI prompt in your code, test the risky ones, show what held up"></a>
+
+[PromptVet](https://github.com/ramialbatal/promptvet) finds every AI prompt in your code, works out which ones can do real harm, and tests those. It reports what held up on one page that legal, product and security can read, plus a fix list for your coding agent.
+
+<br clear="left">
+
+- **What it checks:** twelve kinds of risk, from hidden instructions in documents to leaking data and runaway cost, mapped to the OWASP Top 10 for LLM applications.
+- **Asks before it runs:** it shows its test plan and waits for your approval. Tests run locally with promptfoo.
+- **Tried on real projects:** paperless-gpt, graphiti and Karpathy's llm-council.
+
+#### mapper-builder
+
 <a href="https://github.com/ramialbatal/mapper-builder"><img src="images/mapper-builder.svg" width="180" align="left" hspace="12" alt="mapper-builder: any text in, the matching entry of your list out"></a>
 
-[mapper-builder](https://github.com/ramialbatal/mapper-builder) is an agent skill that standardises messy data fields before you count or analyse them. It builds mappers: each takes a messy text, such as `"sr. sw eng"` or a receipt line, and returns the matching entry of your list or hierarchy (O*NET, ESCO, ICD-10 or your own categories).
+[mapper-builder](https://github.com/ramialbatal/mapper-builder) standardises messy data fields before you count or analyse them. It builds mappers: each takes a messy text, such as `"sr. sw eng"` or a receipt line, and returns the matching entry of your list or hierarchy (O*NET, ESCO, ICD-10 or your own categories).
 
 <br clear="left">
 
 - **How it works:** your agent asks five quick questions per field, prepares the list once, and saves the result as its own skill that any agent can reuse.
 - **Local by default:** it runs on your computer, free, with no API key. Online models are optional.
 - **Honest about accuracy:** every answer is labelled confident or unsure, and with about 50 checked examples it measures its own accuracy.
-- **Any agent:** Claude Code, Codex, Cursor, Gemini CLI and others.
 
 <br>
 
 ---
 
-### Auto-research
+### Auto-research / autozip
 
 <a href="https://github.com/ramialbatal/autozip"><img src="images/autozip.svg" width="180" align="left" hspace="12" alt="autozip: smaller zip files, found by AI agents"></a>
 
@@ -31,7 +46,7 @@ I'm a data scientist, currently Head of AI at [Beamery](https://beamery.com), fo
 <br clear="left">
 
 - **The goal:** zip files smaller than `zip -9` and Google's zopfli, in half of zopfli's time, that still open in any unzip tool.
-- **So far:** from zip's own algorithm to 6% smaller than `zip -9` at the first milestone, with the strongest level already just ahead of zopfli on the practice files.
+- **So far:** after 278 experiments, 6% smaller than `zip -9`. The strongest level is just ahead of zopfli on the practice files and within 0.01 points of it on the hidden ones.
 - **Built to be trusted:** a score fixed before round 1, hidden test files the agents never see, and AI-written code run only in throwaway sandboxes.
 
 <br>
